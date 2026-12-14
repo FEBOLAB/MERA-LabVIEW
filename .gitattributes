@@ -1,1 +1,2 @@
+LCC-01-HOR_WRL-Modelle/*.wrl -text
 LCC-01-HOR_WRL-Modelle/Patient[[:space:]]transparent.wrl filter=lfs diff=lfs merge=lfs -text
