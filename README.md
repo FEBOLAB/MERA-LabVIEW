@@ -14,6 +14,8 @@ MERA 33 G uses two native LabVIEW 3D Picture Controls. Switch between the room v
 2. Download `MERA-33-G-Windows-x64.zip` from [Releases](https://github.com/FEBOLAB/MERA-LabVIEW/releases) and extract the whole archive.
 3. Run `MERA.exe` from the extracted folder. Keep the models and data alongside it.
 
+**Graphics:** Tested on Windows 11 on a system with an NVIDIA GeForce RTX 4070 Laptop GPU. For smoother 3D playback, use a dedicated GPU (NVIDIA or AMD) if available.
+
 ## Open or build the LabVIEW project
 
 Download `MERA-33-G-Source-LabVIEW-2026.zip` from Releases and open `MERA 33 G.lvproj` in LabVIEW 2026 Q3 for Windows (64-bit). To build the EXE, use **Build Specifications → MERA 33 G → Build** with NI Application Builder.
