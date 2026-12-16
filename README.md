@@ -1,28 +1,19 @@
-# MERA | LabVIEW 3D simulation
+# MERA | Hybrid Operating Room Simulation
 
-MERA (Medical Robot Assistant) is my standalone 3D visualization of a hybrid operating room. I built it in LabVIEW to show how the components of the system move together. It runs as a simulation without connected instruments.
+MERA (Medical Robot Assistant) is a standalone LabVIEW simulation of a hybrid operating room. It shows how the operating table, imaging equipment and robotic arms move together in an eight-phase scenario. It does not connect to medical equipment and is not intended for clinical use.
 
-![Original MERA 3D simulation in LabVIEW](HOR_4.JPG)
+MERA 33 G uses two native LabVIEW 3D Picture Controls. Switch between the room view and **Patient View**, move either camera independently with the mouse, or scrub **Timeline** to inspect a specific point in the sequence. Use **Speed** to change the playback rate during a live run. SpaceMouse is not supported in this build.
 
-*Screenshot of the original version.*
+[Watch the MERA simulation](https://www.youtube.com/watch?v=bnEHQE_WrWE). The video shows the same scenario as 33 G, with a different interface.
 
-[Watch the original demonstration on YouTube: Virtual automation with LabVIEW](https://www.youtube.com/watch?v=bnEHQE_WrWE)
+## Run on Windows
 
-## How it works
+1. Install the [NI LabVIEW 2026 Q3 Run-Time Engine for Windows (64-bit)](https://www.ni.com/en/support/downloads/software-products/download.labview-runtime.html).
+2. Download `MERA-33-G-Windows-x64.zip` from [Releases](https://github.com/FEBOLAB/MERA-LabVIEW/releases) and extract the whole archive.
+3. Run `MERA.exe` from the extracted folder. Keep the models and data alongside it.
 
-- **Scene:** Individual CAD models are assembled into a hierarchy of 3D components.
-- **Motion:** The simulation updates the components in relation to one another so their coordinated motion is visible in the scene.
-- **Interface:** The front panel presents the 3D view and controls for running the simulation.
+## Open or build the LabVIEW project
 
-## Run MERA 27
+Download `MERA-33-G-Source-LabVIEW-2026.zip` from Releases and open `MERA 33 G.lvproj` in LabVIEW 2026 Q3 for Windows (64-bit). To build the EXE, use **Build Specifications → MERA 33 G → Build** with NI Application Builder.
 
-1. Download the MERA 27 ZIP from [Releases](https://github.com/FEBOLAB/MERA-LabVIEW/releases) when the release is available to you. Extract the whole archive and keep the folders together.
-2. On Windows, open the included LabVIEW project in **LabVIEW 2026 (64-bit)** with the Web Browser Control and WebGL 2 support.
-3. Open the **MERA 27** VI and select **Run**. Wait for the 3D scene to load. To end the simulation, use **STOP** on the Display tab.
-
-The release archive includes the project, required SubVIs, all 41 VRML models, and the local Three.js renderer and its license. The original WRL files are also kept in this repository; the large patient model is tracked through Git LFS.
-
-Tested on Windows with LabVIEW 2026 (64-bit) and an NVIDIA GeForce RTX 4070 Laptop GPU-equipped workstation. NVIDIA is not a stated requirement. Scene startup was verified from a fresh ZIP extraction; a fully offline run was not verified.
-
-**Original design and implementation:** FEBOLAB.
-
+**Project:** FEBOLAB. **3D models:** sourced from GrabCAD.
