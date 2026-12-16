@@ -2,6 +2,8 @@
 
 MERA (Medical Robot Assistant) is a standalone LabVIEW simulation of a hybrid operating room. It shows how the operating table, imaging equipment and robotic arms move together in an eight-phase scenario. It does not connect to medical equipment and is not intended for clinical use.
 
+![MERA simulation](HOR_4.JPG)
+
 MERA 33 G uses two native LabVIEW 3D Picture Controls. Switch between the room view and **Patient View**, move either camera independently with the mouse, or scrub **Timeline** to inspect a specific point in the sequence. Use **Speed** to change the playback rate during a live run. SpaceMouse is not supported in this build.
 
 [Watch the MERA simulation](https://www.youtube.com/watch?v=bnEHQE_WrWE). The video shows the same scenario as 33 G, with a different interface.
